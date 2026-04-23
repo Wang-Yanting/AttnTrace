@@ -1,4 +1,4 @@
-# AttnTrace: Attention-based Context Traceback for Long-Context LLMs
+# AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption
 
 <p align='center'>
     <img alt="AttnTrace" src='assets/fig1.png' width='65%'/>
@@ -144,7 +144,7 @@ For more applications, please try out our demo [here](https://huggingface.co/spa
 
 ```bib
 @article{wang2025attntrace,
-    title={AttnTrace: Attention-based Attribution for Long-Context LLMs},
+    title={AttnTrace: Contextual Attribution of Prompt Injection and Knowledge Corruption},
     author={Wang Yanting, Geng Runpeng, Chen Ying and Jia Jinyuan},
     year={2025}
 }
